@@ -2510,3 +2510,4 @@ taken,2026-12-08,Tuesday,5:00 PM,2026-12-07 17:14:45,Monday,1,0.3,
 opened,2026-12-14,Monday,12:30 PM,2026-12-07 17:15:29,Monday,7,,
 taken,2026-12-14,Monday,12:30 PM,2026-12-07 17:15:35,Monday,7,0.1,
 opened,2026-12-19,Saturday,4:30 PM,2026-12-07 17:21:02,Monday,12,,
+taken,2026-12-19,Saturday,4:30 PM,2026-12-08 01:41:02,Tuesday,11,500.0,"script was off for a while, so this is a rough upper bound"
